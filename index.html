@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Ashwin Sawant portfolio</title>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="left-navbar">
+      <button class="hamburger-button" onclick="displayMenue()">☰</button>
+      <div class="hamburger-menue" id="menue" >
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+      <h1>My Portfolio</h1>
+    </div>
+    <div class="right-navbar">
+      <a href="https://github.com/power-100" target="_blank" class="logo-link" >
+        <img src="image&video/github-logo.png" alt="GitHub link">
+      </a>
+      <a href="https://www.linkedin.com/in/ashwin-sawant-48244324a/" target="_blank" class="logo-link" >
+        <img src="image&video/linkedin-logo.png" alt="LinkedIn link">
+      </a>
+    </div>
+  </nav>
+  
+
+          <!-- hero -->
+
+  <div class="hero"> 
+    <h>Hello, I'm Ashwin Sawant</h>
+    <p>Aspiring Software Engineer | Problem Solver | Tech Enthusiast</p>
+    <a href="#project"><button>View My Work</button></a>
+  </div>
+
+      <!-- about me -->
+
+  <div class="about-me" id="about">
+    <h1>About Me</h1>
+    <p>I’m Ashwin Sawant, an aspiring software engineer currently pursuing my B.E. in Electronics & Telecommunication at Atharva College of Engineering, Mumbai University. I’m learning web development and love turning ideas into interactive projects while continuously exploring new tools and technologies.</p>
+  </div>
+
+  <!-- <div class="project-section">
+    <h1>Projects</h1>
+    <div>
+      <img src="image&video/self-driving-car-thumbmail.png" alt="">
+    </div>
+
+  </div> -->
+ 
+
+
+  <section id="projects" class="project-section">
+
+    
+    <h2>Projects</h2>
+    <div class="projects">
+
+      <div class="project-card" onclick="openModal('Self-Driving Car','Developed a self-driving car model using Udacity’s driving simulator. The training data was collected directly from the simulator, and a machine learning model was trained to predict steering angles and control the car’s movement autonomously. The project demonstrates end-to-end learning for self-driving applications, from data collection to model deployment in a virtual environment.','https://github.com/power-100/self-driving-cars.git','image&video/self-driving-car.mp4')">
+        <img src="image&video/self-driving-car-thumbmail.png" alt="Project 1" >
+        <h3>Self-Driving Car</h3>
+        <p>ML model for autonomous driving.</p>
+      </div>
+
+      <div class="project-card" onclick="openModal('Rock-Paper-Scissors','Built an interactive Rock-Paper-Scissors game using HTML, CSS, and JavaScript. The game allows users to play against the computer with dynamic score tracking and responsive UI, demonstrating core concepts of frontend development and DOM manipulation.','https://github.com/power-100/Rock-Paper-Scissors-Game.git','image&video/rock-papper-scissors.mp4')">
+        <img src="image&video/rps.png" alt="Project 2">
+        <h3>Rock-Paper-Scissors</h3>
+        <p>Browser game with HTML, CSS, JS.</p>
+      </div>
+
+      <div class="project-card" onclick="openModal('CivicReport','CivicReport is a modern, social media-inspired web application designed to revolutionize how communities report, track, and resolve civic issues. The platform combines the familiar social media user experience with powerful civic engagement tools, creating an accessible and engaging way for citizens to participate in community improvement.','https://github.com/power-100/social-issue.git','image&video/civic-report.mp4')">
+        <img src="image&video/civic.png" alt="Project 3">
+        <h3>CivicReport</h3>
+        <p>social-media platform for Crowdsourced Civic Issue Reporting</p>
+      </div>
+      
+    </div>
+  </section>
+
+<!-- project discriotion modal -->
+
+  <div id="projectModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <video id="modalVideo" src="" autoplay loop muted playsinline></video>
+      <!-- <img id="modalVideo" src="" alt="Project Thumbnail"> -->
+      <h3 id="modalTitle">Project Title</h3>
+      <p id="modalDescription">Project description goes here...</p>
+      <a id="modalLink" href="#" target="_blank">View on GitHub</a>
+    </div>
+  </div>
+
+  <div class="cont" id="contact">
+
+    <h1>Contact Me</h1>
+    <p>✉︎  ashwinsawant1403@gmail.com</p>
+    <p>✉︎  ashwinsawant-extc@atharvacoe.ac.in</p>
+    <p>☏  91+9167862248</p>
+
+    <div class="right-navbar last-link">
+      <a href="https://github.com/power-100" target="_blank" class="logo-link" >
+        <img src="image&video/github-logo.png" alt="GitHub link">
+      </a>
+      <a href="https://www.linkedin.com/in/ashwin-sawant-48244324a/" target="_blank" class="logo-link" >
+        <img src="image&video/linkedin-logo.png" alt="LinkedIn link">
+      </a>
+    </div>
+  </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
